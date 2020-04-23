@@ -11,16 +11,16 @@ Welcome to the Pan-8.1-Rest-API wiki!
 * Learn to create parallel processing to do multiple firewalls at the same time
 * add timer for rebooting
 
-`version you want to go to: 9.1.2`
-`0 % Downloading PanOS complete`
-`53 % Downloading PanOS complete`
-`99 % Downloading PanOS complete`
-`0 % complete Installing PanOS`
-`55 % complete Installing PanOS`
-`52 % complete Installing PanOS`
-`61 % complete Installing PanOS`
-`64 % complete Installing PanOS`
-`72 % complete Installing PanOS`
-`97 % complete Installing PanOS`
-`DO YOU WANT TO REBOOT  Y/N?: y`
-`192.168.0.10 is still booting`
+version you want to go to: 9.1.2
+0 % Downloading PanOS complete
+53 % Downloading PanOS complete
+99 % Downloading PanOS complete
+0 % complete Installing PanOS
+55 % complete Installing PanOS
+52 % complete Installing PanOS
+61 % complete Installing PanOS
+64 % complete Installing PanOS
+72 % complete Installing PanOS
+97 % complete Installing PanOS
+DO YOU WANT TO REBOOT  Y/N?: y
+192.168.0.10 is still booting
