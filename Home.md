@@ -3,7 +3,7 @@ Welcome to the Pan-8.1-Rest-API wiki!
 * Edit firewallstoupgrade.txt with 1 IP per line
 * Connect the devices to the terminal server and mgmt to the switch.
 * IP the devices *this alpha version is using DHCP, but it'll probably need to be changed to static,
-* Currently there's manual Y/N for the reboot of the firewall after install for safety reasons at this time.
+* Currently there's manual Y/N for the reboot of the firewall after install for safety reasons at this time.<br>
 
 * Future - convert the rest API calls into variables so it's more modular and less code
 * Add more error handling and input validation
