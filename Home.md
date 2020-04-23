@@ -11,8 +11,8 @@ Welcome to the Pan-8.1-Rest-API wiki!
 * Learn to create parallel processing to do multiple firewalls at the same time
 * add timer for rebooting
 
-version you want to go to: 9.1.2\n
-0 % Downloading PanOS complete\n
+version you want to go to: 9.1.2<br>
+0 % Downloading PanOS complete<br>
 53 % Downloading PanOS complete
 99 % Downloading PanOS complete
 0 % complete Installing PanOS
