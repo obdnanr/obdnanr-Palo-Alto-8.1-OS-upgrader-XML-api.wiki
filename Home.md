@@ -13,14 +13,14 @@ Welcome to the Pan-8.1-Rest-API wiki!
 
 version you want to go to: 9.1.2<br>
 0 % Downloading PanOS complete<br>
-53 % Downloading PanOS complete
-99 % Downloading PanOS complete
-0 % complete Installing PanOS
-55 % complete Installing PanOS
-52 % complete Installing PanOS
-61 % complete Installing PanOS
-64 % complete Installing PanOS
-72 % complete Installing PanOS
-97 % complete Installing PanOS
-DO YOU WANT TO REBOOT  Y/N?: y
-192.168.0.10 is still booting
+53 % Downloading PanOS complete<br>
+99 % Downloading PanOS complete<br>
+0 % complete Installing PanOS<br>
+55 % complete Installing PanOS<br>
+52 % complete Installing PanOS<br>
+61 % complete Installing PanOS<br>
+64 % complete Installing PanOS<br>
+72 % complete Installing PanOS<br>
+97 % complete Installing PanOS<br>
+DO YOU WANT TO REBOOT  Y/N?: y<br>
+192.168.0.10 is still booting<br>
