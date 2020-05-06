@@ -1,4 +1,4 @@
-Welcome to the Pan-8.1-Rest-API wiki!
+Welcome to the Pan-8.1-upgrader-XML-API wiki!
 
 * Edit firewallstoupgrade.txt with 1 IP per line
 * Currently there's manual Y/N for the reboot of the firewall after install for safety reasons at this time.<br>
